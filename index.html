@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kado Ramen · Brooklyn</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="booking.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#home"
+        ><svg
+          width="49"
+          viewBox="0 0 50 50"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3"
+        >
+          <path
+            d="M3 23h44q-4 17-22 17T3 23ZM17 44h16M16 23q-3-9 5-11l26-8M22 23q-3-5 4-7l22-5M29 23q-1-5 4-8"
+          /></svg
+        >KADO</a
+      >
+      <nav><a href="#menu">Menu</a><a href="#visit">Find us</a></nav>
+      <button class="book">Request a table ↗</button>
+    </header>
+    <main id="home">
+      <section class="hero">
+        <div class="type">
+          <div class="eyebrow"><span lang="ja">角 ラーメン</span> Brooklyn, NY</div>
+          <h1>KADO<br />RAMEN</h1>
+          <p>House noodles. Slow broth. <br />Twenty seats on a Brooklyn corner.</p>
+          <a href="#menu">See the menu ↓</a>
+        </div>
+        <img src="noodles.webp" alt="Chopsticks lifting golden noodles above a bowl" />
+      </section>
+      <div class="band">
+        <span>Handmade daily</span><span>✳</span><span>Walk-ins welcome</span><span>✳</span
+        ><span>Tue – Sun, 5 – 11 PM</span>
+      </div>
+      <section id="menu">
+        <div class="food">
+          <img
+            src="bowl.webp"
+            loading="lazy"
+            alt="Spicy ramen with eggs, scallions and chopped chilies"
+          />
+        </div>
+        <div class="list">
+          <div class="eyebrow">Dinner <button id="print">Print menu ↗</button></div>
+          <h2>Bowls</h2>
+          <dl>
+            <dt>Classic shoyu <span>$17</span></dt>
+            <dd>Chicken broth, pork belly, bamboo, egg</dd>
+            <dt>Red miso <span>$19</span></dt>
+            <dd>Chili oil, black garlic, minced pork, egg</dd>
+            <dt>Forest shio <span>$18</span></dt>
+            <dd>Kombu broth, shiitake, grilled corn, tofu</dd>
+          </dl>
+          <h2>On the side</h2>
+          <dl>
+            <dt>Cucumber smash <span>$6</span></dt>
+            <dd>Sesame, rice vinegar, ginger</dd>
+            <dt>Gyoza <span>$9</span></dt>
+            <dd>Six pan-fried pork and cabbage dumplings</dd>
+          </dl>
+        </div>
+      </section>
+      <footer id="visit">
+        <div>
+          <h2>Visit Kado</h2>
+          <a href="https://maps.google.com/?q=Smith+St+and+Carroll+St+Brooklyn+NY"
+            >Smith & Carroll, Brooklyn ↗</a
+          >
+        </div>
+        <p>Tuesday – Sunday<br />5 pm – 11 pm<br />Closed Mondays</p>
+        <button class="book">Request a table ↗</button>
+      </footer>
+    </main>
+    <dialog aria-labelledby="title">
+      <form>
+        <button type="button" aria-label="Close" id="close">×</button>
+        <h2 id="title">Your table</h2>
+        <p>
+          We seat parties of up to six. Send your request by email and wait for a reply to confirm.
+        </p>
+        <label>Date<input type="date" name="day" required /></label>
+        <label
+          >Party size<select name="party">
+            <option>1</option>
+            <option selected>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6</option>
+          </select></label
+        >
+        <label
+          >Arrival<select name="time">
+            <option>5 pm</option>
+            <option>6 pm</option>
+            <option selected>7 pm</option>
+            <option>8 pm</option>
+            <option>9 pm</option>
+            <option>10 pm</option>
+          </select></label
+        >
+        <button type="submit">Draft email ↗</button>
+        <output aria-live="polite"></output>
+      </form>
+    </dialog>
+  </body>
+</html>

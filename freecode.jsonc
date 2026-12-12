@@ -1,0 +1,37 @@
+{
+  "template": {
+    "slug": "restaurant",
+    "title": "Kado Ramen",
+    "kind": "Restaurant website",
+    "description": "Build a ramen shop website with a printable dinner menu, directions and reservation requests by email.",
+    "overview": {
+      "about": "Build a ramen shop website with a printable dinner menu, directions and reservation requests by email. Edit the plain HTML, CSS and JavaScript without a build step.",
+      "includes": [
+        "Print-friendly menu",
+        "Party size, date and arrival time picker",
+        "Email drafts for table requests"
+      ]
+    },
+    "tags": [
+      "Website",
+      "Food"
+    ],
+    "cover": {
+      "path": "docs/art/cover.webp",
+      "caption": "Kado Ramen cover"
+    },
+    "screenshots": [
+      {
+        "path": "docs/art/desktop.webp",
+        "caption": "Kado Ramen on desktop"
+      },
+      {
+        "path": "docs/art/mobile.webp",
+        "caption": "Kado Ramen on mobile"
+      }
+    ]
+  },
+  "workspace": {
+    "runtime": "worker"
+  }
+}
