@@ -2,10 +2,10 @@
   "template": {
     "slug": "restaurant",
     "title": "Kado Ramen",
-    "kind": "Restaurant website",
+    "kind": "Restaurant website with reservations",
     "description": "Build a ramen shop website with a printable dinner menu, directions and reservation requests by email.",
     "overview": {
-      "about": "Build a ramen shop website with a printable dinner menu, directions and reservation requests by email. Edit the plain HTML, CSS and JavaScript without a build step.",
+      "about": "Customize a restaurant homepage with a printable dinner menu and table requests. Change the dishes and hours in index.html, then set your reservation inbox, time zone and closing day in booking.js.",
       "includes": [
         "Print-friendly menu",
         "Party size, date and arrival time picker",
@@ -13,8 +13,9 @@
       ]
     },
     "tags": [
-      "Website",
-      "Food"
+      "Websites",
+      "Food",
+      "Small business"
     ],
     "cover": {
       "path": "docs/art/cover.webp",
@@ -23,11 +24,25 @@
     "screenshots": [
       {
         "path": "docs/art/desktop.webp",
-        "caption": "Kado Ramen on desktop"
+        "caption": "Kado Ramen on desktop",
+        "dimensions": {
+          "width": 1280,
+          "height": 850
+        }
       },
       {
         "path": "docs/art/mobile.webp",
-        "caption": "Kado Ramen on mobile"
+        "caption": "Kado Ramen on mobile",
+        "dimensions": {
+          "width": 390,
+          "height": 844
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does the form confirm a table?",
+        "answer": "Guests can copy a request or send it through their email app. The restaurant replies to confirm availability. There is no live seating inventory."
       }
     ]
   },
